@@ -1,0 +1,65 @@
+version: "3.9"
+
+services:
+
+  grafana:
+    image: grafana/grafana:latest
+    container_name: grafana
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_SECURITY_ADMIN_USER=admin
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+    volumes:
+      - grafana-data:/var/lib/grafana
+    depends_on:
+      - loki
+      - tempo
+
+  loki:
+    image: grafana/loki:2.9.4
+    container_name: loki
+    ports:
+      - "3100:3100"
+    command: -config.file=/etc/loki/loki-config.yml
+    volumes:
+      - ./loki-config.yml:/etc/loki/loki-config.yml
+      - loki-data:/loki
+
+  promtail:
+    image: grafana/promtail:2.9.4
+    container_name: promtail
+    command: -config.file=/etc/promtail/promtail-config.yml
+    volumes:
+      - ./promtail-config.yml:/etc/promtail/promtail-config.yml
+      - /var/log:/var/log
+      - ../logs:/app/logs
+    depends_on:
+      - loki
+
+  tempo:
+    image: grafana/tempo:2.4.1
+    container_name: tempo
+    command: [ "-config.file=/etc/tempo/tempo-config.yml" ]
+    ports:
+      - "3200:3200"     # Tempo query (Grafana uses this)
+    volumes:
+      - ./tempo-config.yml:/etc/tempo/tempo-config.yml
+      - tempo-data:/var/tempo
+
+  otel-collector:
+    image: otel/opentelemetry-collector:0.97.0
+    container_name: otel-collector
+    command: [ "--config=/etc/otel-collector/config.yml" ]
+    ports:
+      - "4317:4317"     # OTLP gRPC (Spring Boot → Collector)
+      - "4318:4318"     # OTLP HTTP
+    volumes:
+      - ./otel-collector.yml:/etc/otel-collector/config.yml
+    depends_on:
+      - tempo
+
+volumes:
+  grafana-data:
+  loki-data:
+  tempo-data:

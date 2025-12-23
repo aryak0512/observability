@@ -1,0 +1,98 @@
+2025-12-23T22:10:59.977+05:30  INFO 83548 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Starting ActuatorApplication using Java 25 with PID 83548 (/Users/aryak/Downloads/actuator/target/classes started by aryak in /Users/aryak/Downloads/actuator)
+2025-12-23T22:10:59.982+05:30  INFO 83548 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-23T22:11:01.490+05:30  INFO 83548 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-12-23T22:11:01.504+05:30  INFO 83548 --- [actuator] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-23T22:11:01.504+05:30  INFO 83548 --- [actuator] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2025-12-23T22:11:01.552+05:30  INFO 83548 --- [actuator] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1466 ms
+2025-12-23T22:11:02.199+05:30  INFO 83548 --- [actuator] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-12-23T22:11:02.278+05:30  INFO 83548 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-12-23T22:11:02.290+05:30  INFO 83548 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Started ActuatorApplication in 2.961 seconds (process running for 4.355)
+2025-12-23T22:11:02.672+05:30  INFO 83548 --- [actuator] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-23T22:11:02.673+05:30  INFO 83548 --- [actuator] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-23T22:11:02.678+05:30  INFO 83548 --- [actuator] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2025-12-23T22:14:54.748+05:30  INFO 83548 --- [actuator] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-23T22:14:54.788+05:30  INFO 83548 --- [actuator] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-12-23T22:14:57.691+05:30  INFO 84761 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Starting ActuatorApplication using Java 25 with PID 84761 (/Users/aryak/Downloads/actuator/target/classes started by aryak in /Users/aryak/Downloads/actuator)
+2025-12-23T22:14:57.694+05:30  INFO 84761 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-23T22:14:58.623+05:30  INFO 84761 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-12-23T22:14:58.630+05:30  INFO 84761 --- [actuator] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-23T22:14:58.631+05:30  INFO 84761 --- [actuator] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2025-12-23T22:14:58.653+05:30  INFO 84761 --- [actuator] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 907 ms
+2025-12-23T22:14:58.981+05:30  INFO 84761 --- [actuator] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-12-23T22:14:59.019+05:30  INFO 84761 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-12-23T22:14:59.024+05:30  INFO 84761 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Started ActuatorApplication in 1.708 seconds (process running for 2.67)
+2025-12-23T22:14:59.310+05:30  INFO 84761 --- [actuator] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-23T22:14:59.311+05:30  INFO 84761 --- [actuator] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-23T22:14:59.312+05:30  INFO 84761 --- [actuator] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-12-23T22:15:38.411+05:30  INFO 84761 --- [actuator] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-23T22:15:38.426+05:30  INFO 84761 --- [actuator] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-12-23T22:15:41.669+05:30  INFO 85016 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Starting ActuatorApplication using Java 25 with PID 85016 (/Users/aryak/Downloads/actuator/target/classes started by aryak in /Users/aryak/Downloads/actuator)
+2025-12-23T22:15:41.671+05:30  INFO 85016 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-23T22:15:42.262+05:30  INFO 85016 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-12-23T22:15:42.270+05:30  INFO 85016 --- [actuator] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-23T22:15:42.270+05:30  INFO 85016 --- [actuator] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2025-12-23T22:15:42.289+05:30  INFO 85016 --- [actuator] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 586 ms
+2025-12-23T22:15:42.590+05:30  INFO 85016 --- [actuator] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-12-23T22:15:42.625+05:30  INFO 85016 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-12-23T22:15:42.630+05:30  INFO 85016 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Started ActuatorApplication in 1.276 seconds (process running for 2.05)
+2025-12-23T22:15:43.058+05:30  INFO 85016 --- [actuator] [RMI TCP Connection(3)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-23T22:15:43.058+05:30  INFO 85016 --- [actuator] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-23T22:15:43.059+05:30  INFO 85016 --- [actuator] [RMI TCP Connection(3)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-12-23T22:15:58.417+05:30  INFO 85016 --- [actuator] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-23T22:15:58.425+05:30  INFO 85016 --- [actuator] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-12-23T22:16:00.820+05:30  INFO 85110 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Starting ActuatorApplication using Java 25 with PID 85110 (/Users/aryak/Downloads/actuator/target/classes started by aryak in /Users/aryak/Downloads/actuator)
+2025-12-23T22:16:00.823+05:30  INFO 85110 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-23T22:16:01.349+05:30  INFO 85110 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-12-23T22:16:01.356+05:30  INFO 85110 --- [actuator] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-23T22:16:01.356+05:30  INFO 85110 --- [actuator] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2025-12-23T22:16:01.376+05:30  INFO 85110 --- [actuator] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 518 ms
+2025-12-23T22:16:01.678+05:30  INFO 85110 --- [actuator] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-12-23T22:16:01.711+05:30  INFO 85110 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-12-23T22:16:01.716+05:30  INFO 85110 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Started ActuatorApplication in 1.305 seconds (process running for 2.086)
+2025-12-23T22:16:01.974+05:30  INFO 85110 --- [actuator] [RMI TCP Connection(2)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-23T22:16:01.975+05:30  INFO 85110 --- [actuator] [RMI TCP Connection(2)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-23T22:16:01.976+05:30  INFO 85110 --- [actuator] [RMI TCP Connection(2)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-12-23T22:18:06.927+05:30  INFO 85110 --- [actuator] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-23T22:18:06.936+05:30  INFO 85110 --- [actuator] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-12-23T22:18:09.624+05:30  INFO 85732 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Starting ActuatorApplication using Java 25 with PID 85732 (/Users/aryak/Downloads/actuator/target/classes started by aryak in /Users/aryak/Downloads/actuator)
+2025-12-23T22:18:09.626+05:30  INFO 85732 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-23T22:18:10.156+05:30  INFO 85732 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-12-23T22:18:10.163+05:30  INFO 85732 --- [actuator] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-23T22:18:10.163+05:30  INFO 85732 --- [actuator] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2025-12-23T22:18:10.182+05:30  INFO 85732 --- [actuator] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 521 ms
+2025-12-23T22:18:10.498+05:30  INFO 85732 --- [actuator] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-12-23T22:18:10.534+05:30  INFO 85732 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-12-23T22:18:10.539+05:30  INFO 85732 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Started ActuatorApplication in 1.262 seconds (process running for 2.224)
+2025-12-23T22:18:10.808+05:30  INFO 85732 --- [actuator] [RMI TCP Connection(2)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-23T22:18:10.808+05:30  INFO 85732 --- [actuator] [RMI TCP Connection(2)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-23T22:18:10.809+05:30  INFO 85732 --- [actuator] [RMI TCP Connection(2)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-12-23T22:18:21.802+05:30  INFO 85732 --- [actuator] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-23T22:18:21.809+05:30  INFO 85732 --- [actuator] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-12-23T22:18:23.643+05:30  INFO 85810 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Starting ActuatorApplication using Java 25 with PID 85810 (/Users/aryak/Downloads/actuator/target/classes started by aryak in /Users/aryak/Downloads/actuator)
+2025-12-23T22:18:23.646+05:30  INFO 85810 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-23T22:18:24.203+05:30  INFO 85810 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-12-23T22:18:24.211+05:30  INFO 85810 --- [actuator] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-23T22:18:24.211+05:30  INFO 85810 --- [actuator] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2025-12-23T22:18:24.238+05:30  INFO 85810 --- [actuator] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 539 ms
+2025-12-23T22:18:24.550+05:30  INFO 85810 --- [actuator] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-12-23T22:18:24.588+05:30  INFO 85810 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-12-23T22:18:24.593+05:30  INFO 85810 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Started ActuatorApplication in 1.332 seconds (process running for 1.94)
+2025-12-23T22:18:24.893+05:30  INFO 85810 --- [actuator] [RMI TCP Connection(1)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-23T22:18:24.893+05:30  INFO 85810 --- [actuator] [RMI TCP Connection(1)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-23T22:18:24.894+05:30  INFO 85810 --- [actuator] [RMI TCP Connection(1)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-12-23T22:22:25.069+05:30  INFO 85810 --- [actuator] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-23T22:22:25.106+05:30  INFO 85810 --- [actuator] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-12-23T22:24:41.442+05:30  INFO 87710 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Starting ActuatorApplication using Java 25 with PID 87710 (/Users/aryak/Downloads/actuator/target/classes started by aryak in /Users/aryak/Downloads/actuator)
+2025-12-23T22:24:41.445+05:30  INFO 87710 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-23T22:24:42.110+05:30  INFO 87710 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-12-23T22:24:42.117+05:30  INFO 87710 --- [actuator] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-23T22:24:42.118+05:30  INFO 87710 --- [actuator] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2025-12-23T22:24:42.137+05:30  INFO 87710 --- [actuator] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 657 ms
+2025-12-23T22:24:42.457+05:30  INFO 87710 --- [actuator] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-12-23T22:24:42.491+05:30  INFO 87710 --- [actuator] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-12-23T22:24:42.495+05:30  INFO 87710 --- [actuator] [main] com.aryak.actuator.ActuatorApplication   : Started ActuatorApplication in 1.372 seconds (process running for 1.909)
+2025-12-23T22:24:42.982+05:30  INFO 87710 --- [actuator] [RMI TCP Connection(4)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-23T22:24:42.982+05:30  INFO 87710 --- [actuator] [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-23T22:24:42.984+05:30  INFO 87710 --- [actuator] [RMI TCP Connection(4)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-12-23T22:25:14.240+05:30  INFO 87710 --- [actuator] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-23T22:25:14.249+05:30  INFO 87710 --- [actuator] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete

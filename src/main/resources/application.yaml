@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: actuator
+management:
+  tracing:
+    sampling:
+      probability: 1.0
+logging:
+  file:
+    name: logs/app.log
+otel:
+  exporter:
+    otlp:
+      endpoint: http://localhost:4317
